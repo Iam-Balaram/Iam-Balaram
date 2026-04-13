@@ -94,7 +94,7 @@ I enjoy solving real-world problems through code and continuously learning new t
 
 * 📧 Email: [balarammukhi245@gmail.com](mailto:balarammukhi245@gmail.com)
 * 🔗 LinkedIn: [https://linkedin.com/in/balaram-mukhi/](https://linkedin.com/in/balaram-mukhi/)
-* 💻 GitHub: [https://github.com/balarammukhi245-create/](https://github.com/balarammukhi245-create/)
+* 💻 GitHub: [[https://github.com/balarammukhi245-create/](https://github.com/balarammukhi245-create/)](https://github.com/Iam-Balaram)
 
 ---
 
