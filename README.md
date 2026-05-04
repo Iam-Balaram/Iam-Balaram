@@ -1,117 +1,149 @@
-# Hi there 👋, I'm Balaram Mukhi
+# 👋 Hi, I'm Balaram Mukhi
+
+🚀 Full Stack Developer (MERN) | AI-Integrated Applications | Real-Time Systems
+
+---
 
 ## 🚀 About Me
 
-Aspiring Software Engineer with a strong foundation in Full-Stack Web Development. I specialize in building responsive and scalable web applications using the MERN stack.
+I am an aspiring Software Engineer with hands-on experience in building **scalable full-stack web applications, real-time systems, and AI-powered solutions**.
 
-I enjoy solving real-world problems through code and continuously learning new technologies to improve my development skills.
+I transitioned from an Electrical Engineering background into software development, driven by a strong interest in building impactful digital products.
 
-* 🎓 B.Tech in Electrical & Electronics Engineering (2022–2025)
-* 💻 Transitioning from Electrical field to IT (Full Stack Development)
-* 🌱 Currently improving problem-solving, system design, and JavaScript skills
-* 🎯 Goal: To become a skilled Full Stack Developer and work on impactful products
+- 🎓 B.Tech in Electrical & Electronics Engineering (2022–2026)
+- 💻 Transitioned from Electrical field → Full Stack Development
+- ⚡ Experience in MERN stack, REST APIs, and real-time applications
+- ☁️ Deployment experience with AWS EC2, Vercel, and Render
+- 🎯 Goal: To build high-performance, scalable, and user-focused applications
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 💡 Programming Languages
+### 💡 Languages
+- JavaScript (ES6+)
+- TypeScript
+- Python
 
-* JavaScript
-* Python
+### 🎨 Frontend
+- React.js
+- Vite
+- Tailwind CSS
+- HTML5, CSS3
 
-### 🎨 Frontend Development
-
-* HTML
-* CSS
-* JavaScript
-* React.js
-* Tailwind CSS
-
-### ⚙️ Backend Development
-
-* Node.js
-* Express.js
-* REST APIs
+### ⚙️ Backend
+- Node.js
+- Express.js
+- REST APIs
+- JWT Authentication
 
 ### 🗄️ Databases
+- MongoDB
+- MySQL
 
-* MongoDB
-* MySQL
-
-### 🧰 Tools & Platforms
-
-* Git & GitHub
-* VS Code
-* Postman
-* Chrome DevTools
-* Vercel
-* Render
-
-### 🤝 Other Skills
-
-* Debugging
-* Problem Solving
+### ☁️ Cloud & Tools
+- AWS EC2
+- Vercel
+- Render
+- Git & GitHub
+- Postman
+- Docker
+- Chrome DevTools
 
 ---
 
-## 📂 Projects
+## 🚀 Featured Projects
 
-### 🔹 Streamify – Chat & Video Calling App
+### 🛒 Full Stack E-Commerce Application
+🔗 **Live:**  
+Frontend: https://ecommerce-app-frontend-ten-lyart.vercel.app/  
+Backend: https://ecommerce-app-backend-three-gamma.vercel.app/  
+Admin: https://ecommerce-app-admin-eight-pi.vercel.app/  
 
-* Built using MERN Stack with real-time chat and video calling
-* Implemented authentication system (login/signup)
-* Added friend request & messaging system
-* Integrated Stream API for video calls
+**Highlights:**
+- 🔐 JWT-based authentication (User & Admin)
+- 🛍️ Product management & cart system
+- 💳 Payment integration (Razorpay, Stripe, COD)
+- ☁️ Cloudinary for image uploads
+- 📦 Order management system
 
-### 🔹 NxtWatch – YouTube Clone
+---
 
-* Developed using React.js
-* Implemented authentication & protected routes
-* Used Context API for state management
-* Features: video listing, saved videos, error handling
+### 🌐 Streamify – Real-Time Chat & Video Platform  
+🔗 **Live:** https://streamify-video-call-app.onrender.com  
 
-### 🔹 Insta Share – Instagram Clone
+**Highlights:**
+- 💬 Real-time 1-to-1 chat system
+- 📹 Video calling integration
+- 🧑‍🤝‍🧑 Friend request system
+- 🔐 Secure authentication using JWT & cookies
+- ⚡ Optimized UI with React Query
 
-* Built with React and REST APIs
-* Features: posts, stories, likes, search
-* Fully responsive UI
+---
+
+### 🤖 AI-Powered Developer Portfolio  
+🔗 **Live:** https://fullstack-portfolio-gray.vercel.app/  
+
+**Highlights:**
+- 🎨 Modern responsive UI (React + Vite + Tailwind)
+- 🤖 AI chatbot assistant (API-based)
+- 📜 Certifications showcase
+- 📬 EmailJS contact form
+- ⚡ Performance optimized
+
+---
+
+### 🎨 Pear Media AI Studio  
+🔗 **Live:** https://pear-media-ai.vercel.app/  
+
+**Highlights:**
+- 🧠 Text → Image AI generation workflow
+- 🖼️ Image → AI variation system
+- 🤖 Integration with OpenAI / Gemini APIs
+- ✨ Prompt engineering + human-in-the-loop editing
+
+---
+
+## 💼 Internship Experience
+
+**Full Stack Development Intern – Saiket Systems (Dec 2025 – Jan 2026)**  
+- Built responsive web applications using React & Tailwind  
+- Developed REST APIs using Node.js & Express  
+- Implemented CRUD functionality with API integration  
 
 ---
 
 ## 📜 Certifications
 
-* Programming Foundations with Python – NxtWave
-* JavaScript Essentials – NxtWave
-* React JS – NxtWave
-* Node.js – NxtWave
-* Introduction to Databases – NxtWave
-* Developer Foundations – NxtWave
+- Programming Foundations (Python) – NxtWave  
+- JavaScript Essentials – NxtWave  
+- React JS – NxtWave  
+- Node.js – NxtWave  
+- Databases (SQL) – NxtWave  
+- Developer Foundations – NxtWave  
 
 ---
 
 ## 📫 Connect With Me
 
-* 📧 Email: [balarammukhi245@gmail.com](mailto:balarammukhi245@gmail.com)
-* 🔗 LinkedIn: [https://linkedin.com/in/balaram-mukhi/](https://linkedin.com/in/balaram-mukhi/)
-* 💻 GitHub: (https://github.com/Iam-Balaram)
+- 📧 Email: balarammukhi245@gmail.com  
+- 🔗 LinkedIn: https://linkedin.com/in/balaram-mukhi/  
+- 💻 GitHub: https://github.com/Iam-Balaram  
 
 ---
 
-## 💼 For Recruiters
+## 💼 Open to Opportunities
 
-I am actively looking for entry-level Full Stack Developer opportunities where I can:
+I am actively looking for **Entry-Level Full Stack Developer roles** where I can:
 
-* Contribute to real-world projects
-* Learn from experienced developers
-* Grow my technical and problem-solving skills
-
-If you are hiring or have an opportunity, feel free to connect with me.
+- Contribute to real-world scalable applications  
+- Work with experienced teams  
+- Continuously improve my problem-solving and system design skills  
 
 ---
 
 ## ⚡ Fun Fact
 
-I started my career in Electrical Engineering and now I'm powering my journey in Software Development ⚡
+⚡ I started my journey in Electrical Engineering and now I build **full-stack and AI-powered applications**.
 
 ---
